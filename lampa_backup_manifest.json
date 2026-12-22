@@ -1,0 +1,18 @@
+{
+  "format": "lampa-backup-chunks-v1",
+  "total_parts": 12,
+  "parts": [
+    "https://vladdd198808.github.io/lmp/lampa_backup_part_001.txt",
+    "https://vladdd198808.github.io/lmp/lampa_backup_part_002.txt",
+    "https://vladdd198808.github.io/lmp/lampa_backup_part_003.txt",
+    "https://vladdd198808.github.io/lmp/lampa_backup_part_004.txt",
+    "https://vladdd198808.github.io/lmp/lampa_backup_part_005.txt",
+    "https://vladdd198808.github.io/lmp/lampa_backup_part_006.txt",
+    "https://vladdd198808.github.io/lmp/lampa_backup_part_007.txt",
+    "https://vladdd198808.github.io/lmp/lampa_backup_part_008.txt",
+    "https://vladdd198808.github.io/lmp/lampa_backup_part_009.txt",
+    "https://vladdd198808.github.io/lmp/lampa_backup_part_010.txt",
+    "https://vladdd198808.github.io/lmp/lampa_backup_part_011.txt",
+    "https://vladdd198808.github.io/lmp/lampa_backup_part_012.txt"
+  ]
+}
